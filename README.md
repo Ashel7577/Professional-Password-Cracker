@@ -11,8 +11,7 @@ A comprehensive password security assessment tool with multiple attack vectors f
 - **Web Dashboard** - Real-time monitoring interface
 - **Progress Tracking** - Live statistics and performance metrics
 
-its generates detailed report instantly.
-Its now live at https://ashel.pythonanywhere.com/
+It generates a detailed report when a run finishes.
 
 Use examples : 
 Ashel - 5c26da76736a805e4b37ae8bc098cd4d
